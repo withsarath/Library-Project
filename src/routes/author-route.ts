@@ -6,11 +6,6 @@ import { eq } from "drizzle-orm";
 import { AuthorTable } from "../db/schema.ts";
 
 const authRouter = new Hono();
-type Author = {
-  id: string;
-  name: string;
-  birthday?: Date | null;
-};
 
 const authorSchema = z.object({
   name: z.string().min(1),
